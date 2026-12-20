@@ -12,8 +12,8 @@ jobs:
       matrix:
         node: [18, 20, 22]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: ${{ matrix.node }}
           cache: npm
@@ -21,3 +21,13 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: node dist/cli.js --rules
+
+  action:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Scan a clean sample project with the published action
+        uses: ./
+        with:
+          path: test/action-fixture
+          fail-on: low

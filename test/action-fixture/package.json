@@ -1,0 +1,4 @@
+{
+  "name": "clean-sample",
+  "dependencies": { "next": "16.0.0" }
+}

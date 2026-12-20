@@ -13,10 +13,10 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: actions/setup-node@v4
+    - uses: actions/setup-node@v5
       with:
         node-version: 22
     - shell: bash
       run: |
-        cd "${{ github.action_path }}" && npm ci --silent && npm run build --silent
+        (cd "${{ github.action_path }}" && npm ci --silent && npm run build --silent)
         node "${{ github.action_path }}/dist/cli.js" "${{ inputs.path }}" --fail-on "${{ inputs.fail-on }}" --md vibe-audit-report.md
