@@ -11,7 +11,7 @@ It runs on your machine, reads your files and never sends your code anywhere. No
 ## Run it
 
 ```bash
-npx github:cliffdaniel/vibe-audit ./my-app
+npx github:jdanielarenasv/vibe-audit ./my-app
 ```
 
 Requires Node.js 18 or newer. The first run downloads and builds the tool (a few seconds).
@@ -54,7 +54,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: cliffdaniel/vibe-audit@main
+      - uses: jdanielarenasv/vibe-audit@main
         with:
           fail-on: high
 ```
@@ -67,7 +67,7 @@ This is a fast first pass for the most common mistakes, not a full security revi
 
 I'm Daniel Arenas, a senior full-stack engineer (React, Next.js, Supabase, AI agents). I fix and harden vibe-coded apps: RLS policies, moving keys to the server, auth that actually checks on the server.
 
-- Portfolio and case studies: [cliffdaniel.github.io](https://cliffdaniel.github.io)
+- Portfolio and case studies: [jdanielarenasv.github.io](https://jdanielarenasv.github.io)
 - Hire me on Fiverr: [fix bugs in your vibe coded React or Next.js app](https://www.fiverr.com/danielarenas675/fix-bugs-in-your-vibe-coded-react-or-nextjs-app)
 
 ## Development

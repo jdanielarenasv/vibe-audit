@@ -48,7 +48,7 @@ export function markdownReport(findings: Finding[], scanned: number, target: str
   const lines = [
     `# Security audit: ${target}`,
     '',
-    `Scanned ${scanned} files with [vibe-audit](https://github.com/cliffdaniel/vibe-audit).`,
+    `Scanned ${scanned} files with [vibe-audit](https://github.com/jdanielarenasv/vibe-audit).`,
     '',
     `| Critical | High | Medium | Low |`,
     `|---|---|---|---|`,

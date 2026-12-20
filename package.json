@@ -30,11 +30,11 @@
     "nextjs",
     "cli"
   ],
-  "author": "Daniel Arenas (https://cliffdaniel.github.io)",
+  "author": "Daniel Arenas (https://jdanielarenasv.github.io)",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/cliffdaniel/vibe-audit"
+    "url": "https://github.com/jdanielarenasv/vibe-audit"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",
