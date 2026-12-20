@@ -1,0 +1,44 @@
+{
+  "name": "vibe-audit",
+  "version": "0.1.0",
+  "description": "Find the security holes AI coding tools leave behind: exposed keys, Supabase tables without RLS, permissive policies and vulnerable Next.js versions.",
+  "type": "module",
+  "bin": {
+    "vibe-audit": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "audit:fixture": "node dist/cli.js test/fixtures/vulnerable-app"
+  },
+  "keywords": [
+    "vibe-coding",
+    "lovable",
+    "bolt",
+    "supabase",
+    "rls",
+    "security",
+    "audit",
+    "nextjs",
+    "cli"
+  ],
+  "author": "Daniel Arenas (https://cliffdaniel.github.io)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cliffdaniel/vibe-audit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
